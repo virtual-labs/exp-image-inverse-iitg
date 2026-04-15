@@ -1,1 +1,1 @@
-## Experiment name
+## Image Inverse (Inverse + Wiener Filtering)

@@ -2,38 +2,59 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "Motion blur is caused by:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Sensor noise",
+        "b": "Camera/object movement",
+        "c": "Low contrast",
+        "d": "Threshold error"
       },
-      "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
-      },
-      "correctAnswer": "a",
+      "correctAnswer": "b",
       "difficulty": "beginner"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "Inverse filtering is done in:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Spatial domain",
+        "b": "Frequency domain",
+        "c": "Wavelet domain",
+        "d": "Histogram domain"
       },
-      "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Wiener filter accounts for:",
+      "answers": {
+        "a": "Only blur",
+        "b": "Only noise",
+        "c": "Blur and noise",
+        "d": "Neither"
       },
       "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "PSF represents:",
+      "answers": {
+        "a": "Histogram",
+        "b": "Blur kernel",
+        "c": "Edge map",
+        "d": "Noise model"
+      },
+      "correctAnswer": "b",
       "difficulty": "beginner"
+    },
+    {
+      "question": "Inverse filtering fails when:",
+      "answers": {
+        "a": "PSF known",
+        "b": "Noise present",
+        "c": "RGB image",
+        "d": "Grayscale image"
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
     }
   ]
 }
